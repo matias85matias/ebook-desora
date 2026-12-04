@@ -1,0 +1,22 @@
+/* Colores por papeles: cámbialos aquí (o pruébalos con ?tema=uva / ?tema=limao) */
+:root {
+  --bloco: #C02769;      /* el fondo de color: hero, manifiesto, pie de página */
+  --tinta: #170a1f;      /* letras gigantes, títulos, bordes, secciones oscuras */
+  --papel: #fff6ea;      /* secciones claras, botones claros */
+  --acento: #F2A93B;     /* botón CTA principal — único color de ese tono en toda la página */
+  --lilas: #fde8ed;      /* botón claro sobre el bloque */
+
+  --f-nome: 'Dela Gothic One', 'Outfit', system-ui, sans-serif;
+  --f-titulo: 'Outfit', system-ui, sans-serif;
+  --f-picho: 'Rubik Wet Paint', 'Outfit', cursive;
+
+  --borda: 3px;
+  --sombra: 4px 4px 0 var(--tinta);
+  --margem: clamp(16px, 2.8vw, 40px);
+  /* escala de sitio: 1 px de diseño hasta 1280, se encoge por debajo, nunca crece */
+  --su: min(1px, 100vw / 1280);
+  --ease: cubic-bezier(0.25, 1, 0.5, 1);
+}
+html.tema-uva { --bloco: #9e1f56; --tinta: #12070f; --lilas: #fbd3e2; }
+html.tema-limao { --acento: #f7c35a; }
+@media (max-width: 760px) { :root { --su: min(1px, 100vw / 390); --borda: 2.5px; --sombra: 3px 3px 0 var(--tinta); } }

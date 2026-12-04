@@ -1,0 +1,22 @@
+/* Colores por papeles: cámbialos aquí (o pruébalos con ?tema=uva / ?tema=limao) */
+:root {
+  --bloco: #7a22e6;      /* el fondo de color: hero, manifiesto, pie de página, tarjeta de la franquicia */
+  --tinta: #170a1f;      /* letras gigantes, títulos, bordes, secciones oscuras */
+  --papel: #fff6ea;      /* secciones claras, botones claros */
+  --acento: #c6ff3d;     /* botón del menú, grafiti sobre el bloque */
+  --lilas: #e9d9ff;      /* botón claro sobre el bloque */
+
+  --f-nome: 'Dela Gothic One', 'Outfit', system-ui, sans-serif;
+  --f-titulo: 'Outfit', system-ui, sans-serif;
+  --f-picho: 'Rubik Wet Paint', 'Outfit', cursive;
+
+  --borda: 3px;
+  --sombra: 4px 4px 0 var(--tinta);
+  --margem: clamp(16px, 2.8vw, 40px);
+  /* escala de sitio: 1 px de diseño hasta 1280, se encoge por debajo, nunca crece */
+  --su: min(1px, 100vw / 1280);
+  --ease: cubic-bezier(0.25, 1, 0.5, 1);
+}
+html.tema-uva { --bloco: #5e1a8c; --tinta: #12071a; --lilas: #e6d3f5; }
+html.tema-limao { --acento: #f2ff2e; }
+@media (max-width: 760px) { :root { --su: min(1px, 100vw / 390); --borda: 2.5px; --sombra: 3px 3px 0 var(--tinta); } }

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Desora · postres en vaso que se venden solos</title>
+  <meta name="description" content="El método para armar y vender postres en vaso como emprendimiento. Ebook digital.">
+  <meta name="theme-color" content="#C02769">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="./img/janela.webp" type="image/webp">
+  <!-- primera pintura: nunca la página cruda. Activa el tema (?tema=) y la apertura antes de cualquier archivo.
+       Con ?pronto (o movimiento reducido, o un enlace con ancla) la página nace armada. -->
+  <script>
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      var t = /[?&]tema=(uva|limao)\b/.exec(location.search);
+      if (t) r.classList.add('tema-' + t[1]);
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      var reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduzido) r.classList.add('reduzido');
+      var pronto = /[?&]pronto\b/.test(location.search) || reduzido || location.hash.length > 1;
+      if (!pronto) {
+        r.classList.add('abertura-on');
+        setTimeout(function () { if (!window.__purpa) r.classList.remove('abertura-on'); }, 4000);
+      }
+    })();
+  </script>
+  <style>
+    html { --bloco: #C02769; --tinta: #170a1f; background: var(--bloco); }
+    html.tema-uva { --bloco: #9e1f56; --tinta: #12070f; }
+    body { margin: 0; }
+    html:not(.assentou) *, html:not(.assentou) ::before, html:not(.assentou) ::after { transition: none !important; }
+    /* mientras la apertura no empieza, las piezas que entran con ella quedan ocultas */
+    .abertura-on .hero__copo, .abertura-on .hero__extra, .abertura-on .hero__base > * { visibility: hidden; }
+  </style>
+  <link rel="stylesheet" href="/src/styles/site.css">
+</head>
+<body>
+  <!-- @secao nav -->
+  <main>
+    <!-- @secao hero -->
+    <!-- @secao passagem -->
+    <!-- @secao manifesto -->
+    <!-- @secao cardapio -->
+    <!-- @secao monte -->
+    <!-- @secao delivery -->
+    <!-- @secao franquia -->
+    <!-- @secao fecho -->
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

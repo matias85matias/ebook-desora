@@ -1,0 +1,27 @@
+<header class="nav">
+  <a class="nav__marca" href="#topo" aria-label="Purpa, inicio">
+    <span class="nav__selo"><svg viewBox="0 0 100 120" aria-hidden="true"><path d="M58 30 L67 3 a4.5 4.5 0 0 1 8.6 2.6 L67 33 Z"/><path d="M12 52 C10 44 16 38 23 38 C24 30 32 25 39 28 C42 20 54 18 59 25 C66 21 76 25 77 33 C85 33 91 41 88 52 Z"/><path d="M8 50 H92 a3 3 0 0 1 3 3 v4 a3 3 0 0 1 -3 3 H8 a3 3 0 0 1 -3 -3 v-4 a3 3 0 0 1 3 -3 Z"/><path d="M13 60 H87 L79 113 a6 6 0 0 1 -6 5 H27 a6 6 0 0 1 -6 -5 Z"/></svg></span>
+    <span class="nav__nome">Purpa</span>
+  </a>
+  <nav class="nav__acoes" aria-label="Principal">
+    <a class="botao nav__cardapio" href="#cardapio">Menú</a>
+    <button class="nav__menu" type="button" aria-label="Abrir la navegación" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__fundo" data-fecha></div>
+  <div class="menu__gaveta" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <button class="menu__fecha" type="button" data-fecha aria-label="Cerrar la navegación"><span></span><span></span></button>
+    <nav class="menu__links" aria-label="Secciones">
+      <a href="#cardapio">Menú</a>
+      <a href="#monte">Arma el tuyo</a>
+      <a href="#pedir">Delivery</a>
+      <a href="#franquia">Franquicia</a>
+      <a href="#contato">Contacto</a>
+    </nav>
+    <div class="menu__pe">
+      <a class="botao botao--acento" href="#pedir">Pedir ahora</a>
+      <p>Todos los días, de 11:00 a 23:00</p>
+    </div>
+  </div>
+</div>

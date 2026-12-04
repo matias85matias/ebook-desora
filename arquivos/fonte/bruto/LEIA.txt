@@ -1,0 +1,35 @@
+Fotos nuevas de Purpa: guárdalas aquí, en PNG, con estos nombres, y corre `npm run imagens` desde la raíz del proyecto.
+El script (fonte/imagens.mjs) solo toca las fotos que estén en esta carpeta y las guarda en public/img/ con los nombres
+que el HTML ya usa. Para rehacer una sola: `npm run imagens -- copo` (o fachada, complementos, f-entrega...).
+
+copo.png            el vaso de açaí de frente, entero, sobre un fondo liso y claro, con luz pareja (para el recorte).
+                    Se vuelve public/img/copo.webp (900 px de ancho, recortado, con el contorno blanco de sticker).
+                    Es el vaso del hero, del menú, de la app dibujada y del pie de página.
+                    Proporción de la demo: 0.535 (742 × 1387 después del recorte). Con otra proporción, ajusta
+                    --copo-ar en src/sections/hero.css y el width/height de la <img class="copo"> en hero.html.
+
+complementos.png    una hoja con seis toppings en una cuadrícula de 3 × 2, cada uno solo en su celda, con espacio, sobre
+complementos2.png   un fondo gris claro liso. El orden de las celdas (de izquierda a derecha, de arriba hacia abajo):
+                    complementos:  morango (fresa), banana, granola, leite (leche en polvo), pacoca (mazapán), kiwi
+                    complementos2: uva, coco, granulado (chispas de chocolate), castanha (nuez de la India),
+                                   avela (crema de avellana), condensado (leche condensada)
+                    Cada celda se vuelve public/img/extra-<nombre>.webp (420 px, recortada, con contorno de sticker).
+                    Los seis de la primera hoja también quedan alrededor del vaso en el hero.
+
+fachada.png         la tienda vista desde afuera (cuadro horizontal, cerca de 4 : 3.4). Se vuelve
+                    public/img/fachada.webp (1400 px).
+
+f-montando.png      las seis fotos cuadradas de la cinta del manifiesto (la "comanda"). Se vuelven
+f-colher.png        public/img/fotos/<nombre>.webp (720 × 720; una foto que no sea cuadrada se corta al centro).
+f-dividindo.png
+f-entrega.png
+f-academia.png
+f-balcao.png
+
+Recortes (vaso y toppings): en macOS 14 o más reciente el script recorta solo (fonte/recorta.swift). En otro
+sistema, recorta antes con cualquier removedor de fondo y guarda el PNG transparente al lado, con -recorte en el
+nombre: copo-recorte.png, extra-morango-recorte.png... (las celdas de cada hoja, extra-<nombre>.png, el script las
+corta la primera vez que corre; recorta cada una y córrelo de nuevo).
+
+Las dos fotos de banco (la de dentro de las letras del hero y la de la transición) no salen de aquí: `npm run fotos` descarga
+las de la demo; para usar las tuyas, ver la sección "Personalizar" de la guía.
