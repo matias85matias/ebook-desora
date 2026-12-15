@@ -3,6 +3,7 @@ export function menu(lenis) {
   const raiz = document.documentElement;
   const botao = document.querySelector('.nav__menu');
   const caixa = document.getElementById('menu');
+  if (!botao || !caixa) return; // no hay menú en esta versión
   const gaveta = caixa.querySelector('.menu__gaveta');
   const abre = (sim) => {
     raiz.classList.toggle('menu-aberto', sim);

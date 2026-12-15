@@ -1,10 +1,9 @@
 .nav {
-  position: fixed; z-index: 50; top: 0; left: 0; right: 0; height: 72px; padding: 0 var(--margem);
-  display: flex; align-items: center; justify-content: center; pointer-events: none;
+  position: relative; height: 72px; padding: 0 var(--margem);
+  display: flex; align-items: center; justify-content: center;
 }
-.nav > * { pointer-events: auto; }
 .nav__marca { display: flex; align-items: center; gap: 12px; text-decoration: none; pointer-events: auto; }
-.nav__logo { height: 38px; width: auto; display: block; }
+.nav__logo { height: 48px; width: auto; max-width: calc(100vw - 2 * var(--margem)); display: block; }
 .nav__selo {
   width: 44px; height: 44px; border-radius: 50%; background: var(--papel); border: var(--borda) solid var(--tinta);
   display: grid; place-items: center; transition: transform 0.25s var(--ease);
@@ -26,8 +25,8 @@
 .nav__menu:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--tinta); }
 .nav__menu:focus-visible { outline: 3px solid var(--papel); outline-offset: 3px; }
 @media (max-width: 760px) {
-  .nav { height: 64px; }
-  .nav__logo { height: 32px; }
+  .nav { height: 64px; padding: 0 12px; }
+  .nav__logo { height: 42px; }
 }
 
 /* cajón del menú: abre en 0.25 s con todo en su lugar */

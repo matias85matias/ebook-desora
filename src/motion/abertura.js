@@ -7,10 +7,12 @@ export function abertura(nome, { pronto }) {
   const extras = [...document.querySelectorAll('.hero__extra')];
   const linhas = document.querySelectorAll('.hero__frase .linha > span');
   const extrasBase = document.querySelectorAll('.hero__botoes .botao, .hero__hora');
+  const cue = document.querySelector('.hero__cue');
   const fila = [copo, ...extras, ...document.querySelectorAll('.hero__base > *')];
 
   if (pronto) {
     nome.estado.tinta = 1; nome.pinta();
+    if (cue) gsap.set(cue, { opacity: 0.9 });
     return null;
   }
   gsap.set(fila, { visibility: 'visible' });
@@ -36,5 +38,7 @@ export function abertura(nome, { pronto }) {
     // la línea solo se enciende cuando las mayúsculas llegan al borde (si no, el acento aparece solo antes)
     .to(linhas, { opacity: 1, duration: 0.2, ease: 'none', stagger: 0.07 }, 1.69)
     .to(extrasBase, { y: 0, opacity: 1, duration: 0.5, ease: 'power3.out', stagger: 0.06 }, 1.95)
+  // la promesa aparece al último, cuando el vaso y los toppings ya llegaron (~2.6 s)
+  if (cue) tl.to(cue, { opacity: 0.9, duration: 0.5, ease: 'power2.out' }, 2.6);
   return tl;
 }

@@ -9,7 +9,9 @@ import { passagem } from './motion/passagem.js';
 import { tickers, fotosDasFaixas } from './motion/ticker.js';
 import { pichos } from './motion/picho.js';
 import { secoes, nomeRodape } from './motion/secoes.js';
+import { faq } from './motion/faq.js';
 import { menu } from './motion/menu.js';
+import { centraCopo } from './motion/copo.js';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 const raiz = document.documentElement;
@@ -39,6 +41,7 @@ async function iniciar() {
   nomeRodape();
   menu(lenis);
   const nome = montarNome();
+  centraCopo();
   const tl = abertura(nome, { pronto });
   const depois = () => { vivo(); camadas(); monta(); };
   if (tl) tl.eventCallback('onComplete', depois); else depois();
@@ -46,6 +49,7 @@ async function iniciar() {
   manifesto();
   pichos();
   secoes();
+  faq();
 
   ScrollTrigger.create({
     trigger: '.hero', start: 'bottom 80px',

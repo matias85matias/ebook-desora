@@ -19,17 +19,21 @@ export function secoes() {
   }
   if (REDUZIDO) { document.querySelectorAll('.chip[data-i]').forEach((c) => c.classList.add('marcado')); return; }
 
-  // menú: los vasos saltan de la línea, del más chico al más grande
+  // menú: los vasos saltan de la línea (solo si existen — en DESORA la sección fue reconvertida)
   const copos = document.querySelectorAll('.tamanho__copo img');
-  gsap.set(copos, { yPercent: 40, scale: 0.6, opacity: 0 });
-  entra('.tamanhos', () => gsap.to(copos, { yPercent: 0, scale: 1, opacity: 1, duration: 0.7, ease: 'back.out(2)', stagger: 0.09, clearProps: 'transform' }), 'top 78%');
+  if (copos.length) {
+    gsap.set(copos, { yPercent: 40, scale: 0.6, opacity: 0 });
+    entra('.tamanhos', () => gsap.to(copos, { yPercent: 0, scale: 1, opacity: 1, duration: 0.7, ease: 'back.out(2)', stagger: 0.09, clearProps: 'transform' }), 'top 78%');
+  }
 
-  // delivery: el celular sube y se endereza un poco con el scroll; los toppings se marcan solos cuando aparece
-  gsap.fromTo('.celular__corpo', { y: 90, rotation: 16 }, {
-    y: -50, rotation: 6, ease: 'none', scrollTrigger: { trigger: '.delivery', start: 'top bottom', end: 'bottom top', scrub: true },
-  });
+  // delivery: sección eliminada en DESORA — guards para evitar crashes
+  if (document.querySelector('.celular__corpo')) {
+    gsap.fromTo('.celular__corpo', { y: 90, rotation: 16 }, {
+      y: -50, rotation: 6, ease: 'none', scrollTrigger: { trigger: '.delivery', start: 'top bottom', end: 'bottom top', scrub: true },
+    });
+  }
   const chips = [...document.querySelectorAll('.chip[data-i]')];
-  entra('.celular', () => chips.forEach((c, i) => gsap.delayedCall(0.5 + i * 0.4, () => {
+  if (chips.length) entra('.celular', () => chips.forEach((c, i) => gsap.delayedCall(0.5 + i * 0.4, () => {
     c.classList.add('marcado');
     gsap.fromTo(c, { scale: 0.85 }, { scale: 1, duration: 0.5, ease: 'back.out(3)' });
   })), 'top 70%');
@@ -49,6 +53,7 @@ export function secoes() {
 // el nombre del pie de página ocupa todo el ancho (mide y ajusta la fuente)
 export function nomeRodape() {
   const el = document.querySelector('.rodape__nome');
+  if (!el) return;
   const ajusta = () => {
     el.style.setProperty('--fs-nome', '100px');
     const w = el.scrollWidth;

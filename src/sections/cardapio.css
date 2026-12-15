@@ -84,3 +84,19 @@
   .tamanho__selo { width: 76px; height: 120px; right: 4%; }
   .tamanho__selo > span { font-size: 12px; }
 }
+
+/* bloque 3: dolor/problema — tarjetas sin vaso, con titular grande + descripción */
+.tamanho__titulo {
+  display: block; padding: calc(36 * var(--su)) calc(14 * var(--su)) 0;
+  font: 900 calc(28 * var(--su))/1.05 var(--f-titulo); text-transform: uppercase; letter-spacing: -0.02em;
+}
+/* la tarjeta con el redondel necesita más espacio arriba para que el sello no tape el título */
+.tamanho--destaque .tamanho__titulo { padding-top: calc(140 * var(--su)); }
+/* sin imagen de vaso: eliminar la línea del piso (gradient en background de .tamanho) */
+.tamanhos--problema .tamanho { background: none; }
+
+@media (max-width: 760px) {
+  .tamanho__titulo { font-size: calc(20 * var(--su)); padding: calc(28 * var(--su)) calc(10 * var(--su)) 0; }
+  .tamanho--destaque .tamanho__titulo { padding-top: 130px; }
+  .tamanhos--problema .tamanho__nota { padding: 0 calc(10 * var(--su)) calc(14 * var(--su)); text-align: left; }
+}

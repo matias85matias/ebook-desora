@@ -1,39 +1,108 @@
 <section class="fecho" id="contato" data-fecho>
-  <h2 class="fecho__titulo"><span class="linha"><span>¿Te dio antojo?</span></span><span class="linha"><span>Lo batimos al momento.</span></span></h2>
-  <div class="fecho__botoes">
-    <a class="botao botao--acento" href="#pedir">Pedir ahora</a>
-    <a class="botao" href="#cardapio">Ver menú</a>
-  </div>
+  <h2 class="fecho__titulo">
+    <span class="linha"><span>¿Y si hoy</span></span>
+    <span class="linha"><span>es el día?</span></span>
+  </h2>
+  <p class="fecho__bajada">No necesitás esperar el momento perfecto. Necesitás un vaso, una receta, y las ganas de arrancar.</p>
 </section>
 <footer class="rodape">
   <div class="rodape__topo">
-    <div class="rodape__col">
-      <h3>Horario</h3>
-      <p>Todos los días, de 11:00 a 23:00<br>Delivery hasta las 22:30</p>
-    </div>
-    <div class="rodape__col">
-      <h3>Contacto</h3>
-      <p><a href="mailto:hola@purpa.ejemplo">hola@purpa.ejemplo</a><br><a href="#pedir">WhatsApp de la tienda</a></p>
-    </div>
-    <div class="rodape__col">
-      <h3>Síguenos</h3>
-      <ul class="rodape__redes">
-        <li><a href="#contato" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" class="cheio"/></svg></a></li>
-        <li><a href="#contato" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.6 2.3 4.4 5 4.6"/></svg></a></li>
-        <li><a href="#contato" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/><path d="M9 9.5c.3 2.2 2.3 4.3 5 5l1.2-1.4-2-1-1 .8c-1-.5-1.8-1.3-2.2-2.2l.8-1-1-2z" class="cheio"/></svg></a></li>
+    <div class="oferta">
+      <p class="oferta__pretitulo">Tu primer vaso puede ser hoy.</p>
+      <h2 class="titulo oferta__titulo">🎁 Hoy te llevás <span class="resalte">todo esto</span></h2>
+      <p class="oferta__sub">El ebook + los 2 bonos, en un solo pago.</p>
+      <img class="oferta__mockup" src="./img/oferta-mockup.png" alt="Vista previa del contenido de DESORA" loading="lazy">
+      <ul class="oferta__lista">
+        <li><span class="oferta__item-nombre">Ebook DESORA — 18 recetas + método completo</span></li>
+        <li><span class="oferta__item-nombre">Bono 1: Kit Calculá y Gana</span><del>$7.900</del></li>
+        <li><span class="oferta__item-nombre">Bono 2: Combos para Fiestas</span><del>$6.900</del></li>
       </ul>
-    </div>
-    <div class="rodape__col">
-      <h3>Navegar</h3>
-      <p><a href="#cardapio">Menú</a><br><a href="#monte">Arma el tuyo</a><br><a href="#franquia">Franquicia</a></p>
+      <p class="oferta__valor">Valor total: <del>$44.700</del></p>
+      <p class="oferta__precio">Hoy pagás solo <strong>$14.900</strong></p>
+      <a class="botao botao--acento oferta__cta" href="https://desora.impultienda.ar/checkout">Quiero empezar ahora</a>
+      <div class="oferta__confianza">
+        <p class="oferta__trust"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="10" height="8" rx="2"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg> Pago 100% seguro</p>
+        <img class="oferta__badges" src="./img/pagos-badges.png" alt="Medios de pago: Mercado Pago, Visa, Mastercard" loading="lazy">
+      </div>
     </div>
   </div>
+
+  <section class="faq" id="faq" aria-label="Preguntas frecuentes">
+    <div class="faq__inner">
+      <h2 class="faq__titulo">Preguntas frecuentes</h2>
+      <div class="faq__acordeon">
+
+        <div class="faq__item">
+          <button class="faq__pregunta" aria-expanded="false">
+            <span>¿Necesito experiencia previa para hacer los postres?</span>
+            <span class="faq__icono" aria-hidden="true"></span>
+          </button>
+          <div class="faq__cuerpo">
+            <p class="faq__respuesta">No. Las recetas están explicadas paso a paso, pensadas para alguien que nunca vendió nada antes.</p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__pregunta" aria-expanded="false">
+            <span>¿Necesito un local o maquinaria especial?</span>
+            <span class="faq__icono" aria-hidden="true"></span>
+          </button>
+          <div class="faq__cuerpo">
+            <p class="faq__respuesta">No. Podés arrancar desde tu casa, con los utensilios que ya tenés en tu cocina.</p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__pregunta" aria-expanded="false">
+            <span>¿Cómo recibo el ebook y los bonos?</span>
+            <span class="faq__icono" aria-hidden="true"></span>
+          </button>
+          <div class="faq__cuerpo">
+            <p class="faq__respuesta">Apenas confirmás el pago, te llega todo por acceso digital — podés empezar a leerlo en minutos.</p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__pregunta" aria-expanded="false">
+            <span>¿Desde cuándo puedo empezar a vender?</span>
+            <span class="faq__icono" aria-hidden="true"></span>
+          </button>
+          <div class="faq__cuerpo">
+            <p class="faq__respuesta">Podés arrancar con tu primera tanda apenas termines de leer el método, sin esperar nada más.</p>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__pregunta" aria-expanded="false">
+            <span>¿El pago es seguro?</span>
+            <span class="faq__icono" aria-hidden="true"></span>
+          </button>
+          <div class="faq__cuerpo">
+            <p class="faq__respuesta">Sí, se procesa con Mercado Pago, Visa y Mastercard, con los mismos estándares de seguridad que cualquier compra online.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
   <div class="rodape__palco">
-    <p class="rodape__nome" aria-hidden="true">Purpa</p>
+    <div class="rodape__cierre">
+      <h2 class="rodape__cierre-titulo">Tu primer vaso puede ser hoy.</h2>
+      <p class="rodape__cierre-bajada">No hace falta esperar el momento perfecto. Hace falta el método, y ya lo tenés acá.</p>
+      <a class="botao botao--acento rodape__cierre-cta" href="https://desora.impultienda.ar/checkout">Quiero empezar ahora</a>
+    </div>
     <img class="rodape__copo" src="./img/copo.webp" alt="" loading="lazy">
   </div>
+
   <div class="rodape__base">
-    <span>© 2026 Purpa Açaí</span>
-    <span>Açaí espeso, recién batido</span>
+    <div class="rodape__base-info">
+      <span>© 2026 Desora</span>
+      <span>Postres que enamoran</span>
+    </div>
+    <ul class="rodape__redes">
+      <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" class="cheio"/></svg></a></li>
+      <li><a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/><path d="M9 9.5c.3 2.2 2.3 4.3 5 5l1.2-1.4-2-1-1 .8c-1-.5-1.8-1.3-2.2-2.2l.8-1-1-2z" class="cheio"/></svg></a></li>
+    </ul>
   </div>
 </footer>

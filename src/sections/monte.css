@@ -23,5 +23,31 @@
   .figurinhas__fila li { width: 128px; }
   .figurinhas__fila img { height: 104px; }
 }
-/* aquí la palabra nueva va arriba (debajo de la primera línea está la segunda) */
-.monte__titulo .picho__nova { top: 0; translate: -46% -86%; }
+/* la palabra nueva va debajo del número tachado — hereda posición default de manifesto.css */
+
+/* bloque 4: 4 pasos del método */
+.monte__metodo {
+  max-width: 640px; margin: calc(72 * var(--su)) auto 0;
+  padding: 0 var(--margem); display: grid; gap: calc(3 * var(--borda));
+}
+.monte__paso {
+  border: var(--borda) solid var(--tinta); padding: calc(20 * var(--su)) calc(22 * var(--su));
+}
+.monte__paso-num {
+  display: block; margin-bottom: calc(8 * var(--su));
+  font: 900 calc(11 * var(--su))/1 var(--f-titulo); text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--bloco);
+}
+.monte__paso-desc { margin: 0; font: 600 calc(16 * var(--su))/1.5 var(--f-titulo); }
+.monte__cierre {
+  margin: calc(32 * var(--su)) 0 0; text-align: center;
+  font: 800 calc(13 * var(--su))/1 var(--f-titulo); text-transform: uppercase; letter-spacing: 0.04em;
+  opacity: 0.5;
+}
+@media (max-width: 760px) {
+  .monte__metodo { margin-top: calc(56 * var(--su)); }
+  .monte__paso { padding: calc(16 * var(--su)) calc(14 * var(--su)); }
+  .monte__paso-num { font-size: calc(10 * var(--su)); }
+  .monte__paso-desc { font-size: calc(14 * var(--su)); }
+  .monte__cierre { font-size: calc(12 * var(--su)); }
+}

@@ -1,30 +1,59 @@
-.franquia { background: var(--tinta); padding: 0 var(--margem) calc(140 * var(--su)); }
-.franquia__cartao {
-  position: relative; max-width: 1200px; margin: 0 auto; background: var(--bloco); border-radius: 24px;
-  border: var(--borda) solid var(--papel); padding: calc(54 * var(--su)); display: grid; grid-template-columns: 1fr 1fr;
-  gap: calc(48 * var(--su)); align-items: center; overflow: hidden;
+.bonos {
+  background: var(--bloco); color: var(--papel);
+  padding: calc(80 * var(--su)) var(--margem) calc(100 * var(--su));
 }
-.franquia__sub { margin: calc(20 * var(--su)) 0 0; max-width: 440px; font: 600 calc(17 * var(--su))/1.45 var(--f-titulo); }
-.franquia__numeros { margin: calc(30 * var(--su)) 0; display: grid; grid-template-columns: repeat(3, auto); gap: 22px; justify-content: start; }
-.franquia__numeros div { border-left: var(--borda) solid var(--tinta); padding-left: 12px; }
-.franquia__numeros dt { font: 800 12px/1.2 var(--f-titulo); text-transform: uppercase; letter-spacing: 0.04em; }
-.franquia__numeros dd { margin: 6px 0 0; font: 900 calc(30 * var(--su))/1 var(--f-titulo); }
-.franquia__foto {
-  position: relative; z-index: 1; border-radius: 16px; overflow: hidden; border: var(--borda) solid var(--tinta);
-  aspect-ratio: 4 / 3.4; rotate: 2deg; box-shadow: 6px 6px 0 var(--tinta);
+
+.bonos__topo { text-align: center; margin-bottom: calc(44 * var(--su)); }
+.bonos__titulo { color: var(--papel); }
+.bonos__sub {
+  margin: calc(14 * var(--su)) 0 0;
+  font: 600 calc(17 * var(--su))/1.4 var(--f-titulo);
+  opacity: 0.85;
 }
-.franquia__foto img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease); }
-@media (hover: hover) { .franquia__cartao:hover .franquia__foto img { transform: scale(1.04); } }
-.franquia__picho {
-  position: absolute; left: calc(40 * var(--su)); bottom: calc(-22 * var(--su)); margin: 0; pointer-events: none;
-  font: 400 calc(150 * var(--su))/1 var(--f-picho); color: var(--tinta); opacity: 0.9; rotate: -4deg; white-space: nowrap;
+
+.bonos__lista {
+  max-width: 540px; margin: 0 auto; display: grid; gap: calc(14 * var(--su));
 }
-.franquia__texto { position: relative; z-index: 1; padding-bottom: calc(60 * var(--su)); }
+
+.bono {
+  background: var(--tinta); border-radius: 16px;
+  border: var(--borda) solid rgb(255 246 234 / 0.12);
+  display: flex; align-items: center; gap: calc(20 * var(--su));
+  padding: calc(20 * var(--su));
+}
+
+.bono__imagen {
+  flex: none;
+  width: calc(150 * var(--su)); aspect-ratio: 3 / 4;
+  display: flex; align-items: center; justify-content: center;
+}
+.bono__imagen img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+.bono__info { flex: 1; min-width: 0; }
+.bono__nombre {
+  display: block;
+  font: 900 calc(16 * var(--su))/1.1 var(--f-titulo);
+  text-transform: uppercase; letter-spacing: -0.01em;
+}
+.bono__desc {
+  margin: calc(7 * var(--su)) 0 0;
+  font: 500 calc(14 * var(--su))/1.4 var(--f-titulo);
+  opacity: 0.72;
+}
+.bono__precio {
+  margin: calc(10 * var(--su)) 0 0;
+  font: 900 calc(15 * var(--su))/1 var(--f-titulo);
+}
+.bono__precio del {
+  color: var(--acento);
+  text-decoration-color: var(--papel);
+  text-decoration-thickness: 2px;
+}
+
 @media (max-width: 760px) {
-  .franquia__cartao { grid-template-columns: 1fr; padding: 26px 20px 30px; }
-  .franquia__numeros { grid-template-columns: 1fr; gap: 14px; }
-  .franquia__numeros dd { font-size: 26px; }
-  .franquia__picho { font-size: 55px; left: 14px; bottom: -10px; } /* la palabra entera en el ancho de la tarjeta */
-  .franquia__texto { padding-bottom: 0; }
-  .franquia__foto { margin-bottom: 52px; }
+  .bonos { padding: calc(60 * var(--su)) var(--margem) calc(80 * var(--su)); }
+  .bono { gap: 16px; padding: 18px; }
+  .bono__imagen { width: 130px; }
+  .bono__nombre { font-size: calc(15 * var(--su)); }
+  .bono__desc { font-size: calc(13 * var(--su)); }
 }
